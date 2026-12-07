@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Employees</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>New Employees</h2>
+
+    <form id="employee-form" novalidate>
+      <div class="input-group">
+        <div class="field">
+          <label for="name">Enter Name</label>
+          <input type="text" id="name" placeholder="" />
+        </div>
+        <div class="field">
+          <label for="profession">Enter Profession</label>
+          <input type="text" id="profession" placeholder="" />
+        </div>
+        <div class="field">
+          <label for="age">Enter Age</label>
+          <input type="number" id="age" placeholder="" />
+        </div>
+      </div>
+
+      <button type="submit" id="add-btn">Add User</button>
+    </form>
+
+    <p id="message" class="message"></p>
+
+    <h3>Added Employees</h3>
+    <div id="employee-list" class="employee-list">
+      <p class="empty-text">You have 0 Employees.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
